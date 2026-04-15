@@ -1,0 +1,51 @@
+/*INICIALIZAR ESTILOS básicos*/
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/*Encabezado*/
+header {
+    background-color:rgba(255, 102, 0, 0.5); 
+    color: white;
+    text-align: center;
+    padding: px;
+}
+
+/*Menú de navegacion*/
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background-color: #745514d0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+    }
+
+ nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav ul li a:hover { /* al los elementos li y a cuando colocamos el mouse sobre el link*/
+    background-color: #4c5192;
+    border-radius: 5px;
+    }
+
+    /* contenido principal*/
+    main {
+        padding: 20px;
+    }
+
+    /* pie de pagina */ 
+    footer { 
+        background-color: #f1f1f1;
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+         }
